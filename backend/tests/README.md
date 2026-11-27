@@ -1,0 +1,1 @@
+Add integration tests for: unpaid claim rejection, competing claims, lock expiry, scan result variants, last-line completion, marketplace 503 retries, slow-success followed by 409, permanent 400 failure, and manual retry.
